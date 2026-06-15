@@ -75,7 +75,7 @@ The dashboard includes slicers for Marital Status, Region, and Education, allowi
 ## Project Structure
 
 ```
-images/
+Images/
 ├──dashboard_preview.png
 ├──pivot_table_01.png
 ├──pivot_table_02.png
