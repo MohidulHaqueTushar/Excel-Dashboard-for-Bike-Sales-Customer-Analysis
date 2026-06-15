@@ -12,7 +12,8 @@ The final output is an interactive Excel dashboard built with pivot tables, pivo
 
 ---
 
-![Dashboard Preview](images/dashboard_preview.PNG)
+![Dashboard Preview](Images/dashboard_preview.PNG)
+
 ## Dataset
 
 The dataset contains one record per customer with the following fields:
