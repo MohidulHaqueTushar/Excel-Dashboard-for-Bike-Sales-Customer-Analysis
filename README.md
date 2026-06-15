@@ -12,6 +12,7 @@ The final output is an interactive Excel dashboard built with pivot tables, pivo
 
 ---
 
+![Dashboard Preview](images/dashboard_preview.PNG)
 ## Dataset
 
 The dataset contains one record per customer with the following fields:
@@ -73,8 +74,14 @@ The dashboard includes slicers for Marital Status, Region, and Education, allowi
 ## Project Structure
 
 ```
+images/
+├──dashboard_preview.png
+├──pivot_table_01.png
+├──pivot_table_02.png
+├──pivot_table_03.png
 Raw Data and Completed Dashboard/
 └──Excel_Project_Dataset.xlsx
+
 README.md
 ```
 
